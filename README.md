@@ -2,7 +2,7 @@
 
 Este repositório contém análises sobre óbitos por acidentes de trânsito (CID-10 V01–V89) no Brasil entre 2000 e 2024, usando dados do DATASUS e do IBGE.
 
-![preview](outputs/11_tipo_vitima_pct.png)
+![preview](outputs/figuras/11_tipo_vitima_pct.png)
 
 ## 📁 Estrutura do Projeto
 
